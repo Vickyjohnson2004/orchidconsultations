@@ -6,7 +6,7 @@ export interface ServiceMediaItem {
 }
 
 const serviceImage = (file: string, alt: string): ServiceMediaItem => ({
-  src: `/images/services/${file}`,
+  src: file.startsWith("/") ? file : `/images/services/${file}`,
   alt,
 });
 
@@ -19,8 +19,8 @@ export const serviceMedia: Record<ServiceSlug, readonly ServiceMediaItem[]> = {
   ],
   "software-development": [
     serviceImage(
-      "PHOTO-2026-11-17-19-11-35 3.jpg",
-      "Connected business workflow and document requirements diagram",
+      "/TechnologiesIMG.jpeg",
+      "Enterprise software development technologies",
     ),
   ],
   "access-to-finance": [
