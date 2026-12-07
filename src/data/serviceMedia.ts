@@ -34,7 +34,7 @@ export const serviceMedia: Record<ServiceSlug, readonly ServiceMediaItem[]> = {
     ),
     serviceImage(
       "PHOTO-2026-11-17-19-11-37.jpg",
-      "Business financing document requirements.",
+      "Business financing document requirements",
     ),
   ],
   investment: [
